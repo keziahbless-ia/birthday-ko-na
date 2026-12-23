@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keziah's Birthday — Jan 26</title>
+  <meta name="description" content="A small birthday book of notes for Keziah Bless Lacap.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Schoolbell&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ LANDING ============ -->
+  <section class="landing" id="landing">
+    <div class="landing-inner">
+      <p class="landing-emoji">💌</p>
+      <h1>A small birthday book.</h1>
+      <p class="landing-text">
+        Like the notes you'd open on Christmas morning —
+        except these are for January 26.
+      </p>
+      <p class="landing-text dim">
+        Go on in. And if you'd like, leave a wish inside.
+      </p>
+      <button class="landing-btn" id="enterBtn">open the book →</button>
+    </div>
+  </section>
+
+  <!-- ============ MAIN ============ -->
+  <main class="page" id="main" hidden>
+
+    <!-- HEADER -->
+    <header class="hero">
+      <p class="tiny">🎂</p>
+      <h1>Keziah's Birthday</h1>
+      <p class="sub">January 26</p>
+    </header>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown" aria-label="Countdown to birthday">
+      <div class="cd-item">
+        <span class="cd-num" id="cdDays">—</span>
+        <span class="cd-label">days</span>
+      </div>
+      <div class="cd-item">
+        <span class="cd-num" id="cdHours">—</span>
+        <span class="cd-label">hours</span>
+      </div>
+      <div class="cd-item">
+        <span class="cd-num" id="cdMins">—</span>
+        <span class="cd-label">mins</span>
+      </div>
+      <div class="cd-item">
+        <span class="cd-num" id="cdSecs">—</span>
+        <span class="cd-label">secs</span>
+      </div>
+    </section>
+    <p class="cd-note" id="cdNote"></p>
+
+    <!-- FORM -->
+    <section class="form-card">
+      <form id="messageForm">
+        <input
+          id="nameInput"
+          type="text"
+          maxlength="40"
+          placeholder="your name"
+          autocomplete="name"
+          required
+        >
+        <input
+          id="nicknameInput"
+          type="text"
+          maxlength="30"
+          placeholder="what do you call me? (optional)"
+        >
+        <textarea
+          id="messageInput"
+          maxlength="300"
+          rows="4"
+          placeholder="leave a small wish..."
+          required
+        ></textarea>
+        <button type="submit" id="submitBtn">send 🎉</button>
+        <p class="hint" id="statusMsg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- WALL -->
+    <section class="wall">
+      <div class="wall-head">
+        <span class="wall-label">notes</span>
+        <span class="count" id="messageCount">0</span>
+      </div>
+      <div id="messagesList" class="messages-list"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>💜</p>
+    </footer>
+
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
